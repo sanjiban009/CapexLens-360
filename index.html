@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>CapexLens 360 | Manufacturing Investment Decision Simulator</title>
+<link rel="stylesheet" href="assets/styles.css">
+<script defer src="assets/data.js"></script>
+<script defer src="assets/operations.js"></script>
+<script defer src="assets/model.js"></script>
+<script defer src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to workspace</a>
+<div class="shell">
+<aside class="sidebar">
+<div class="brand"><span class="mark" aria-hidden="true">CL</span><div><strong>CapexLens <em>360</em></strong><small>Investment decision simulator</small></div></div>
+<nav id="navigation" aria-label="Workspaces"></nav>
+<div class="sidefoot"><strong>Meridian Step Footwear</strong><span>Fictional company · Synthetic data</span></div>
+</aside>
+<main id="workspace" tabindex="-1">
+<header class="top">
+<div><strong>Capital investment committee</strong><span id="period"></span></div>
+<div class="tools"><button data-action="demo">Load boardroom scenario</button><button data-action="export">Export model</button></div>
+</header>
+<section id="controls" aria-label="Shared filters"></section>
+<div id="feedback" role="status"></div>
+<div id="content"></div>
+</main>
+</div>
+<section id="printbrief" aria-label="Board brief"></section>
+<input type="file" id="import" accept="application/json,.json" hidden>
+</body>
+</html>
