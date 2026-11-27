@@ -2,7 +2,7 @@
 
 CapexLens 360 is a local investment committee application for Meridian Step Footwear, a fictional three-plant Indian manufacturer. It evaluates five proposals under a ₹5 crore reference budget and links capital allocation to the evidence required before funds release. The rebuilt operating case focuses on Kolkata moulding line M-01. It uses 24 linked monthly records, a 12-month demand and capacity bridge, and two itemised fictional vendor quotes.
 
-**[Financial model](docs/FINANCIAL_MODEL.md) · [Validation](docs/VALIDATION.md) · [Repository and LinkedIn copy](docs/PROJECT_COPY.md)**
+**[Financial model](docs/FINANCIAL_MODEL.md) · [Validation](docs/VALIDATION.md) **
 
 <img width="1440" height="1907" alt="01-boardroom" src="https://github.com/user-attachments/assets/d4983fcf-b2cd-42de-9643-b030bb038cd3" />
 
