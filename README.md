@@ -4,7 +4,8 @@ CapexLens 360 is a local investment committee application for Meridian Step Foot
 
 **[Financial model](docs/FINANCIAL_MODEL.md) · [Validation](docs/VALIDATION.md) · [Repository and LinkedIn copy](docs/PROJECT_COPY.md)**
 
-![Commercial Boardroom](screenshots/01-boardroom.png)
+<img width="1440" height="1907" alt="01-boardroom" src="https://github.com/user-attachments/assets/d4983fcf-b2cd-42de-9643-b030bb038cd3" />
+
 
 ## Run offline
 
@@ -55,9 +56,20 @@ Use **Line Actuals**, **Demand Plan**, **Case Inputs**, and **Vendor Quotes** fo
 
 1. Create a repository and copy the extracted contents into the repository root. Commit and push to `main`.
 2. Under **Settings → Pages**, use **Deploy from a branch**, then choose **main** and **/ (root)**.
-3. Save and open the URL displayed in Pages once deployment finishes. Confirm that the boardroom loads and the scenario selector works.
+3. Save and open the URL displayed in Pages once deployment finishes. Confirm that the boardroom loads and the scenario selector works.<img width="1440" height="3072" alt="02-investment-register" src="https://github.com/user-attachments/assets/90d399a8-a1e6-4e06-92c4-77b00bc295bd" />
+## SCREENSHOTS
+<img width="1440" height="1000" alt="10-operating-evidence" src="https://github.com/user-attachments/assets/e4eba01f-e66b-4965-8b96-b4fce252ecc9" />
+<img width="1440" height="1685" alt="09-base-to-downside" src="https://github.com/user-attachments/assets/ec872698-5b09-41da-8ee4-a3b8d39c349e" />
+<img width="390" height="2974" alt="08-mobile-boardroom" src="https://github.com/user-attachments/assets/78691751-80cf-4fee-be3f-1deab23dd4b3" />
+<img width="1440" height="1401" alt="07-benefits-realisation" src="https://github.com/user-attachments/assets/cf729edc-afa3-44da-a9b4-09a7ff907367" />
+<img width="1440" height="1665" alt="06-committee-decisions" src="https://github.com/user-attachments/assets/ad504e10-6e9a-4413-8393-4bc3958c310b" />
+<img width="1440" height="1497" alt="05-plant-readiness" src="https://github.com/user-attachments/assets/8a45af67-5ad9-4bb0-9f34-bcfdcd326af2" />
+<img width="1440" height="1440" alt="04-capital-allocation" src="https://github.com/user-attachments/assets/7c652e6b-5a84-4c56-9ea2-d59d761a25c3" />
+<img width="1440" height="1665" alt="03-scenario-simulator" src="https://github.com/user-attachments/assets/f685b92c-60ce-48f0-88e1-0d487c9f94e0" />
+<img width="1440" height="3072" alt="02-investment-register" src="https://github.com/user-attachments/assets/83a329db-5cc2-48eb-bdea-398f5a974a19" />
+<img width="1440" height="1907" alt="01-boardroom" src="https://github.com/user-attachments/assets/a8af9d49-dfea-41ae-a51c-fe99873383c6" />
 
-All asset paths are relative. [GitHub Pages publishing source documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
 
 ## Licence
 
